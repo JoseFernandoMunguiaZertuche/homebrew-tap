@@ -33,6 +33,6 @@ class Stkd < Formula
   end
 
   test do
-    system "#{bin}/gt", "--version"
+    assert_match version.to_s, shell_output("#{bin}/gt --version")
   end
 end

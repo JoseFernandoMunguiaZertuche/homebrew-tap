@@ -26,6 +26,6 @@ class Lineman < Formula
   end
 
   test do
-    system "#{bin}/lineman", "--version"
+    assert_match version.to_s, shell_output("#{bin}/lineman --version")
   end
 end

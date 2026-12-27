@@ -29,6 +29,6 @@ class M9m < Formula
   end
 
   test do
-    system "#{bin}/m9m", "version"
+    assert_match version.to_s, shell_output("#{bin}/m9m version")
   end
 end

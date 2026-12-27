@@ -33,6 +33,6 @@ class Rninja < Formula
   end
 
   test do
-    system "#{bin}/rninja", "--version"
+    assert_match version.to_s, shell_output("#{bin}/rninja --version")
   end
 end

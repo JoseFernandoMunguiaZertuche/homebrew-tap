@@ -31,6 +31,6 @@ class Grite < Formula
   end
 
   test do
-    system "#{bin}/grite", "--version"
+    assert_match version.to_s, shell_output("#{bin}/grite --version")
   end
 end

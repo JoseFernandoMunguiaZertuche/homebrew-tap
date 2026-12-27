@@ -30,7 +30,6 @@ class Recurl < Formula
   end
 
   test do
-    system "#{bin}/recurl", "--version"
-    system "#{bin}/recurl", "-s", "https://httpbin.org/get"
+    assert_match "--recurl-strict", shell_output("#{bin}/recurl --recurl-help")
   end
 end

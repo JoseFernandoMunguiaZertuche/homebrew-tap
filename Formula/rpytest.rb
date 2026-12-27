@@ -29,6 +29,6 @@ class Rpytest < Formula
   end
 
   test do
-    system "#{bin}/rpytest", "--version"
+    assert_match version.to_s, shell_output("#{bin}/rpytest --version")
   end
 end
