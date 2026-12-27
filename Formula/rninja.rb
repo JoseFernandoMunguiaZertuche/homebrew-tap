@@ -7,22 +7,22 @@ class Rninja < Formula
   on_macos do
     on_intel do
       url "https://github.com/neul-labs/rninja/releases/download/v0.1.3/rninja-0.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "ed1e36fa9354a0f05fc6bfc8ce82e8610f5bce58b82210a9d4210d587f73de70"
+      sha256 "b0092152ba9a8d8eb8cdb762e7089185ab51e404567abdae618a5ba446d92463"
     end
     on_arm do
       url "https://github.com/neul-labs/rninja/releases/download/v0.1.3/rninja-0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "a6bd583a97a8453da905ed2ffb5c7529cbac0f9202353ae2e610656792ea2bfb"
+      sha256 "a6070fa8d83e69989c6264e7c1a5f29ece02deefe8c6c89dd9db710ce7a86067"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/neul-labs/rninja/releases/download/v0.1.3/rninja-0.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e526f11ecb43e441818815be481315bf7fd524e46ad14a981fa923c21f9f9444"
+      sha256 "f31d94c499dda04732c7e9a9b5705c4b7f591acd0941ab1a83123213fd1f4e5f"
     end
     on_arm do
       url "https://github.com/neul-labs/rninja/releases/download/v0.1.3/rninja-0.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "28c96939a9a5972e8deafc47f3f4abc5cdd6879f94887819ac04f1c2e83a5775"
+      sha256 "5e2a423da6a29e7b2aa6b6c7062c0cf7e17a34f2cdb30dbc37bc1a9e664fe1a2"
     end
   end
 
