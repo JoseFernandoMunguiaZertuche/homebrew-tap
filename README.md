@@ -13,9 +13,16 @@ brew install stkd
 
 ## Available Formulae
 
+- **grite** - Issue tracker that lives in your repo, built for AI agents and humans
+- **lineman** - Wireshark-grade packet analysis. Terminal-native speed.
+- **m9m** - High-performance workflow automation engine with n8n compatibility
+- **recurl** - Drop-in curl replacement with automatic anti-bot bypass
+- **rewget** - wget-compatible wrapper with automatic fallback
+- **rjest** - A fast Jest-compatible test runner written in Rust
+- **rninja** - Drop-in replacement for Ninja build system with caching and improved scheduling
+- **rpytest** - Rust-powered, drop-in replacement for pytest
 - **stkd** - Stack CLI — an open-source, Graphite-compatible tool for managing stacked pull requests on GitHub and GitLab
-- **rjest** - A blazing-fast Jest-compatible test runner written in Rust
-- **rninja** - A drop-in replacement for Ninja build system with caching and improved scheduling
+- **stout** - Fast, Rust-based Homebrew-compatible package manager
 
 ## Updating
 
