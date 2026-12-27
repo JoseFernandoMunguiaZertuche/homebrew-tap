@@ -24,6 +24,11 @@ class M9m < Formula
     end
   end
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     bin.install Dir["m9m*"].first => "m9m"
   end

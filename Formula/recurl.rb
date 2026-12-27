@@ -24,6 +24,11 @@ class Recurl < Formula
     end
   end
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     bin.install "bin/recurl"
     bin.install "bin/recurld" if File.exist?("bin/recurld")

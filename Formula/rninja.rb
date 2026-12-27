@@ -26,6 +26,11 @@ class Rninja < Formula
     end
   end
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     bin.install "rninja"
     bin.install "rninja-cached"

@@ -26,6 +26,11 @@ class Rewget < Formula
 
   depends_on "wget"
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     bin.install "rewget"
     bin.install "rewgetd"

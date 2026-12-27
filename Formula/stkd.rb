@@ -23,6 +23,11 @@ class Stkd < Formula
 
   depends_on "rust" => :build if Hardware::CPU.intel? && OS.mac?
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     if build.stable? && (Hardware::CPU.intel? && OS.mac?)
       system "cargo", "install", "--path", "crates/stkd-cli", "--root", prefix

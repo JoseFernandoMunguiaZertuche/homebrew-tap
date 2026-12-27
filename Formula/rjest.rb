@@ -24,6 +24,11 @@ class Rjest < Formula
     end
   end
 
+  livecheck do
+    url :homepage
+    strategy :github_latest
+  end
+
   def install
     bin.install "jest"
     bin.install "jestd"
